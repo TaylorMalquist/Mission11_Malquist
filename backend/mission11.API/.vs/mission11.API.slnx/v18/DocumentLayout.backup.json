@@ -3,24 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\tsmal\\OneDrive\\Desktop\\College\\Winter 2026\\IS 413\\Homework\\Mission11_Malquist\\backend\\mission11.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{550D41C6-D820-44DB-98B3-1949B35ECCE0}|mission11.API\\mission11.API.csproj|c:\\users\\tsmal\\onedrive\\desktop\\college\\winter 2026\\is 413\\homework\\mission11_malquist\\backend\\mission11.api\\mission11.api\\controllers\\bookstorecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{550D41C6-D820-44DB-98B3-1949B35ECCE0}|mission11.API\\mission11.API.csproj|solutionrelative:mission11.api\\controllers\\bookstorecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58EB1977-BD8D-F983-7626-03523BD90D33}|mission11.API\\mission11.API.csproj|c:\\users\\tsmal\\onedrive\\desktop\\college\\winter 2026\\is 413\\homework\\mission11_malquist\\backend\\mission11.api\\mission11.api\\controllers\\bookstorecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58EB1977-BD8D-F983-7626-03523BD90D33}|mission11.API\\mission11.API.csproj|solutionrelative:mission11.api\\controllers\\bookstorecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{550D41C6-D820-44DB-98B3-1949B35ECCE0}|mission11.API\\mission11.API.csproj|c:\\users\\tsmal\\onedrive\\desktop\\college\\winter 2026\\is 413\\homework\\mission11_malquist\\backend\\mission11.api\\mission11.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{550D41C6-D820-44DB-98B3-1949B35ECCE0}|mission11.API\\mission11.API.csproj|solutionrelative:mission11.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58EB1977-BD8D-F983-7626-03523BD90D33}|mission11.API\\mission11.API.csproj|c:\\users\\tsmal\\onedrive\\desktop\\college\\winter 2026\\is 413\\homework\\mission11_malquist\\backend\\mission11.api\\mission11.api\\data\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58EB1977-BD8D-F983-7626-03523BD90D33}|mission11.API\\mission11.API.csproj|solutionrelative:mission11.api\\data\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{550D41C6-D820-44DB-98B3-1949B35ECCE0}|mission11.API\\mission11.API.csproj|c:\\users\\tsmal\\onedrive\\desktop\\college\\winter 2026\\is 413\\homework\\mission11_malquist\\backend\\mission11.api\\mission11.api\\data\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{550D41C6-D820-44DB-98B3-1949B35ECCE0}|mission11.API\\mission11.API.csproj|solutionrelative:mission11.api\\data\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58EB1977-BD8D-F983-7626-03523BD90D33}|mission11.API\\mission11.API.csproj|c:\\users\\tsmal\\onedrive\\desktop\\college\\winter 2026\\is 413\\homework\\mission11_malquist\\backend\\mission11.api\\mission11.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58EB1977-BD8D-F983-7626-03523BD90D33}|mission11.API\\mission11.API.csproj|solutionrelative:mission11.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{550D41C6-D820-44DB-98B3-1949B35ECCE0}|mission11.API\\mission11.API.csproj|c:\\users\\tsmal\\onedrive\\desktop\\college\\winter 2026\\is 413\\homework\\mission11_malquist\\backend\\mission11.api\\mission11.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{550D41C6-D820-44DB-98B3-1949B35ECCE0}|mission11.API\\mission11.API.csproj|solutionrelative:mission11.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{58EB1977-BD8D-F983-7626-03523BD90D33}|mission11.API\\mission11.API.csproj|c:\\users\\tsmal\\onedrive\\desktop\\college\\winter 2026\\is 413\\homework\\mission11_malquist\\backend\\mission11.api\\mission11.api\\data\\bookdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58EB1977-BD8D-F983-7626-03523BD90D33}|mission11.API\\mission11.API.csproj|solutionrelative:mission11.api\\data\\bookdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{550D41C6-D820-44DB-98B3-1949B35ECCE0}|mission11.API\\mission11.API.csproj|c:\\users\\tsmal\\onedrive\\desktop\\college\\winter 2026\\is 413\\homework\\mission11_malquist\\backend\\mission11.api\\mission11.api\\data\\bookdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{550D41C6-D820-44DB-98B3-1949B35ECCE0}|mission11.API\\mission11.API.csproj|solutionrelative:mission11.api\\data\\bookdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58EB1977-BD8D-F983-7626-03523BD90D33}|mission11.API\\mission11.API.csproj|c:\\users\\tsmal\\onedrive\\desktop\\college\\winter 2026\\is 413\\homework\\mission11_malquist\\backend\\mission11.api\\mission11.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{58EB1977-BD8D-F983-7626-03523BD90D33}|mission11.API\\mission11.API.csproj|solutionrelative:mission11.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -33,8 +33,12 @@
           "SelectedChildIndex": 3,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Book.cs",
               "DocumentMoniker": "C:\\Users\\tsmal\\OneDrive\\Desktop\\College\\Winter 2026\\IS 413\\Homework\\Mission11_Malquist\\backend\\mission11.API\\mission11.API\\Data\\Book.cs",
               "RelativeDocumentMoniker": "mission11.API\\Data\\Book.cs",
@@ -42,16 +46,11 @@
               "RelativeToolTip": "mission11.API\\Data\\Book.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAAwBsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-20T15:27:20.579Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+              "WhenOpened": "2026-03-20T15:27:20.579Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\tsmal\\OneDrive\\Desktop\\College\\Winter 2026\\IS 413\\Homework\\Mission11_Malquist\\backend\\mission11.API\\mission11.API\\Program.cs",
               "RelativeDocumentMoniker": "mission11.API\\Program.cs",
@@ -59,8 +58,7 @@
               "RelativeToolTip": "mission11.API\\Program.cs",
               "ViewState": "AgIAAB4AAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-20T15:42:23.398Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-20T15:42:23.398Z"
             },
             {
               "$type": "Document",
@@ -70,14 +68,14 @@
               "RelativeDocumentMoniker": "mission11.API\\Controllers\\BookStoreController.cs",
               "ToolTip": "C:\\Users\\tsmal\\OneDrive\\Desktop\\College\\Winter 2026\\IS 413\\Homework\\Mission11_Malquist\\backend\\mission11.API\\mission11.API\\Controllers\\BookStoreController.cs",
               "RelativeToolTip": "mission11.API\\Controllers\\BookStoreController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAA3AAAAAAAAAA==",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwBMAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-19T22:58:46.095Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "BookDbContext.cs",
               "DocumentMoniker": "C:\\Users\\tsmal\\OneDrive\\Desktop\\College\\Winter 2026\\IS 413\\Homework\\Mission11_Malquist\\backend\\mission11.API\\mission11.API\\Data\\BookDbContext.cs",
               "RelativeDocumentMoniker": "mission11.API\\Data\\BookDbContext.cs",
@@ -85,12 +83,11 @@
               "RelativeToolTip": "mission11.API\\Data\\BookDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-20T15:35:34.122Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-20T15:35:34.122Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\tsmal\\OneDrive\\Desktop\\College\\Winter 2026\\IS 413\\Homework\\Mission11_Malquist\\backend\\mission11.API\\mission11.API\\appsettings.json",
               "RelativeDocumentMoniker": "mission11.API\\appsettings.json",
@@ -98,8 +95,7 @@
               "RelativeToolTip": "mission11.API\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-19T22:59:05.347Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-19T22:59:05.347Z"
             }
           ]
         }

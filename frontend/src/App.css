@@ -191,5 +191,10 @@
 }
 
 #bookCard ul.list-unstyled li {
-  text-align: center;
+  text-align: left;
+}
+
+/* Book Store title color override */
+.store-title {
+  color: #000000;
 }
