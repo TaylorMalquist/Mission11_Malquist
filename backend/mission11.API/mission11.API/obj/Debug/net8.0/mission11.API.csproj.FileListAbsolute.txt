@@ -135,3 +135,4 @@ C:\Users\tsmal\OneDrive\Desktop\College\Winter 2026\IS 413\Homework\Mission11_Ma
 C:\Users\tsmal\OneDrive\Desktop\College\Winter 2026\IS 413\Homework\Mission11_Malquist\backend\mission11.API\mission11.API\obj\Debug\net8.0\mission11.API.genruntimeconfig.cache
 C:\Users\tsmal\OneDrive\Desktop\College\Winter 2026\IS 413\Homework\Mission11_Malquist\backend\mission11.API\mission11.API\obj\Debug\net8.0\ref\mission11.API.dll
 C:\Users\tsmal\OneDrive\Desktop\College\Winter 2026\IS 413\Homework\Mission11_Malquist\backend\mission11.API\mission11.API\obj\Debug\net8.0\mission11.API.sourcelink.json
+C:\Users\tsmal\OneDrive\Desktop\College\Winter 2026\IS 413\Homework\Mission11_Malquist\backend\mission11.API\mission11.API\bin\Debug\net8.0\Bookstore.sqlite
