@@ -1,0 +1,6 @@
+{
+  "routes": [
+    { "route": "/adminbooks", "serve": "/index.html" },
+    { "route": "/*", "serve": "/index.html" }
+  ]
+}
